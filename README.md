@@ -1,6 +1,6 @@
 # Buddy AI Solutions
 
-Сайт компанії: https://dmytrohusar.github.io/
+Сайт компанії: https://buddyaisolutions.com/
 
 Статичні сторінки без збірки: `index.html` (українською), `en/index.html` (англійською), `style.css`, `img/`.
 
